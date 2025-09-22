@@ -1,0 +1,19 @@
+
+
+
+
+@media (max-width: 950px){
+    .barstaff{
+        width: max-content;
+    }
+
+    .datechart{
+        width: 873px;
+    }
+}
+
+
+
+
+
+@import 'tailwindcss'
